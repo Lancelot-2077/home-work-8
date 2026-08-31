@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  background-color: #ffffff;
+}
+
+.float-layout {
+  width: 956px;
+  margin: 0 auto;
+}
+
+.float-layout__row {
+  width: 954px;
+  height: 70px;
+  margin: 0 0 12px;
+  border: 1px solid #555555;
+  background-color: #f1f1f1;
+}
+
+.float-layout__row--first .float-layout__block,
+.float-layout__row--second .float-layout__block,
+.float-layout__row--third .float-layout__block {
+  width: 146px;
+  height: 46px;
+  margin-top: 11px;
+}
+
+.float-layout__row--first .float-layout__block--left,
+.float-layout__row--second .float-layout__block--left,
+.float-layout__row--third .float-layout__block--left {
+  margin-left: 23px;
+}
+
+.float-layout__row--first .float-layout__block--right,
+.float-layout__row--second .float-layout__block--right-edge,
+.float-layout__row--third .float-layout__block--right-edge {
+  margin-right: 22px;
+}
+
+.float-layout__row--second .float-layout__block--right,
+.float-layout__row--third .float-layout__block--right,
+.float-layout__row--third .float-layout__block--left {
+  margin-left: 20px;
+}
+
+.float-layout__block {
+  border: 1px solid #666666;
+  background-color: #cfcfcf;
+}
+
+.float-layout__block--left {
+  float: left;
+}
+
+.float-layout__block--right,
+.float-layout__group--right,
+.float-layout__stack--right {
+  float: right;
+}
+
+.float-layout__row--fourth,
+.float-layout__row--fifth {
+  height: 132px;
+}
+
+.float-layout__group {
+  width: 318px;
+  height: 108px;
+  margin-top: 11px;
+}
+
+.float-layout__group--right {
+  margin-right: 22px;
+}
+
+.float-layout__group--center {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.float-layout__block--large {
+  width: 146px;
+  height: 106px;
+}
+
+.float-layout__stack {
+  width: 148px;
+  height: 108px;
+}
+
+.float-layout__block--stacked {
+  width: 146px;
+  height: 46px;
+  margin-bottom: 12px;
+}
+
+.float-layout__block--last {
+  margin-bottom: 0;
+}

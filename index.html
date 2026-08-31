@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float layout — домашня робота №8</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="float-layout">
+      <section class="float-layout__row float-layout__row--first" aria-label="Один блок ліворуч, другий праворуч">
+        <div class="float-layout__block float-layout__block--left"></div>
+        <div class="float-layout__block float-layout__block--right"></div>
+      </section>
+
+      <section class="float-layout__row float-layout__row--second" aria-label="Один блок ліворуч, кілька блоків праворуч">
+        <div class="float-layout__block float-layout__block--left"></div>
+        <div class="float-layout__block float-layout__block--right float-layout__block--right-edge"></div>
+        <div class="float-layout__block float-layout__block--right"></div>
+        <div class="float-layout__block float-layout__block--right"></div>
+      </section>
+
+      <section class="float-layout__row float-layout__row--third" aria-label="Два блоки ліворуч, два блоки праворуч">
+        <div class="float-layout__block float-layout__block--left"></div>
+        <div class="float-layout__block float-layout__block--left"></div>
+        <div class="float-layout__block float-layout__block--right float-layout__block--right-edge"></div>
+        <div class="float-layout__block float-layout__block--right"></div>
+      </section>
+
+      <section class="float-layout__row float-layout__row--fourth" aria-label="Три блоки праворуч, два з них один під одним">
+        <div class="float-layout__group float-layout__group--right">
+          <div class="float-layout__block float-layout__block--large float-layout__block--left"></div>
+          <div class="float-layout__stack float-layout__stack--right">
+            <div class="float-layout__block float-layout__block--stacked"></div>
+            <div class="float-layout__block float-layout__block--stacked float-layout__block--last"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="float-layout__row float-layout__row--fifth" aria-label="Три блоки по центру, два з них один під одним">
+        <div class="float-layout__group float-layout__group--center">
+          <div class="float-layout__block float-layout__block--large float-layout__block--left"></div>
+          <div class="float-layout__stack float-layout__stack--right">
+            <div class="float-layout__block float-layout__block--stacked"></div>
+            <div class="float-layout__block float-layout__block--stacked float-layout__block--last"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
